@@ -23,5 +23,9 @@ Michael
   * Learning how the animation works and interactions
 * Up Next
   * Applying animation to game
+  * Parallax
 
-
+Cole
+* Last Week
+  * Made the changes to gems
+  * working on parallax
